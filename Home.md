@@ -4,7 +4,9 @@ Welcome to the bcg-neural-implicits wiki!
 Dies ist die erste Linie oder der Startpunkt.
 
 01.02.2023 ==>
-Persönliche Treffen auf dem Campus, Aufgabenbesprechung, Aufgabenteilung, Klärung bisheriger Probleme und weitere Planung.
+* Persönliche Treffen auf dem Campus, Aufgabenbesprechung, Aufgabenteilung, Klärung bisheriger Probleme und weitere Planung.
+* Test cnn- und Model Code.
+
 
 Hilfpage:
 https://pytorch.org/docs/stable/index.html
