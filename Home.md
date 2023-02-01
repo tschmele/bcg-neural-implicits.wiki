@@ -11,3 +11,4 @@ Dies ist die erste Linie oder der Startpunkt.
 Hilfpage:
 https://pytorch.org/docs/stable/index.html
 https://www.dgp.toronto.edu/projects/fast-winding-numbers/
+http://www.gradientspace.com/tutorials/2018/9/14/point-set-fast-winding
