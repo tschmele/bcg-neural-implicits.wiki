@@ -5,3 +5,7 @@ Dies ist die erste Linie oder der Startpunkt.
 
 01.02.2023 ==>
 Persönliche Treffen auf dem Campus, Aufgabenbesprechung, Aufgabenteilung, Klärung bisheriger Probleme und weitere Planung.
+
+Hilfpage:
+https://pytorch.org/docs/stable/index.html
+https://www.dgp.toronto.edu/projects/fast-winding-numbers/
