@@ -8,6 +8,9 @@ Online Sitzung.
 1. Persönliche Treffen auf dem Campus, Aufgabenbesprechung, Aufgabenteilung, Klärung bisheriger Probleme und weitere Planung.
 2. Test cnn- und Model Code.
 
+09.02.2023 ==>
+
+
 
 
 
