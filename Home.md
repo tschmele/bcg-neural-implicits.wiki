@@ -9,7 +9,7 @@ Online Sitzung.
 2. Test cnn- und Model Code.
 
 09.02.2023 ==>
-
+https://towardsdatascience.com/build-a-simple-neural-network-using-pytorch-38c55158028d
 
 
 
