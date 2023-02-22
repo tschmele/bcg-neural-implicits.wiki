@@ -11,7 +11,12 @@ Online Sitzung.
 09.02.2023 ==>
 https://towardsdatascience.com/build-a-simple-neural-network-using-pytorch-38c55158028d
 
+10.02.2023 ==> 
+15.02.2023 ==>
 
+21.02.2023 ==>
+22.02.2023 ==>
+23.02.2023 ==>
 
 
 ***
