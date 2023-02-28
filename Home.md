@@ -3,6 +3,7 @@
 - - -
 
 Welcome to the bcg-neural-implicits wiki!
+Authors : Babak Sedaghat, Tristan Schmele
 
 ---
 
