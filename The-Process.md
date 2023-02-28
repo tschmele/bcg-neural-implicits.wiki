@@ -22,7 +22,7 @@ Additionally there is a custom datast class to read in the generated sets and ma
 
 The traningsprocess is mostly identical to a previous exercise from this class and has been modified to load the custom dataset. Further change have been made to the loss function, the trainingsrate and the optimizer. All of their current values have been adopted from the [paper](https://github.com/tschmele/bcg-neural-implicits/tree/main/Paper) this project is based on.
 
-A more detailed explanation of the NN model, dataset and training can be found [here](https://github.com/tschmele/bcg-neural-implicits/wiki) (WIP).
+A more detailed explanation of the NN model, dataset and training can be found [here](https://github.com/tschmele/bcg-neural-implicits/wiki/NN).
 
 ## Analysis and Evaluation
 
@@ -30,4 +30,4 @@ To help evaluate the trained NNs, the absolute difference between the estimation
 
 For the purpose of comparing different epochs of one trainingsprocess, loading each epoch and generating its error array has been automated and additionally plots the average error over all epochs.
 
-Further reading on the error evaluation can be found in the [error readme](https://github.com/tschmele/bcg-neural-implicits/wiki/Error-Evaluation-README).
+Further reading on the error evaluation can be found in the [error readme](https://github.com/tschmele/bcg-neural-implicits/wiki/Error-Evaluation-README) and the results of our analysis [here](https://github.com/tschmele/bcg-neural-implicits/wiki/Results).
