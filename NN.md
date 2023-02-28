@@ -1,20 +1,20 @@
 # NN:
 # Our Neurales Netzwerk:
-Für die Konfiguration werden uns zwei Hauptmodus, **Train **und **Test **angeboten (_codiert_).
+Für die Konfiguration werden uns zwei Hauptmodus, **Train** und **Test** angeboten (_codiert_).
 Zunächst muss die jeweilige _Modus_Funktion_ (train oder test) ausgewählt werden. Dann werden verschiedene _Loss_Funktionen_ identifiziert und die geeignete oder passende codiert. Hier gab es bei uns viele Fehler, bis das Problem (_Error_) behoben war.
 Dann sollte die Größe des Datensatzes bestimmt und mit dem Ordner **datenset_generation** verknüpft werden.
 
-## Training Modus:
+### Training Modus:
 Pfad zum initial model, mit dem das Training fortgesetzt werden soll. Keine für Training von Epochen auf, batch size und Anzahl der zu trainierenden Epochen, die durchgelaufen werden sollten, learning rate und report loss jede n batches wird hier eingegeben.
 
-## Training step for one batch:
+### Training step for one batch:
 Führt einen training step for a batch of training data, wenn ein Modell, ein Optimierer und eine loss gegeben sind. Gibt den loss des batches zurück.
 
-## Validation step for one batch:
+### Validation step for one batch:
 Führt einen Validierungsschritt für einen batch von Validierungsdaten durch, wobei ein Modell und eine Verlustfunktion gegeben sind.
 Gibt den Verlust des Stapels und die Netzwerkausgabe zur Berechnung der Genauigkeit zurück.
 
-## Main Function:
+### Main Function:
 Nach dem _Model _Darstellung und _loss _Klassifizierung, laden wir die training data und test data aus **dataset_generation** hier in **Main_NN** rein.
 Hier laden wir eine loop durch die Epochen und aktivieren den Trainings- und Evaluationsmodus und durchlaufen in jedem Modus eine loop durch die Batches.
 
@@ -24,13 +24,13 @@ Der Code für die Verarbeitung von Datenproben kann unübersichtlich und schwer 
 Die PyTorch-Domänenbibliotheken bieten eine Reihe von vorgeladenen Datensätzen (z. B. Fashion**MNIST**), die die Unterklasse torch.utils.data.Dataset bilden und spezifische Funktionen für die jeweiligen Daten implementieren, Die zum Prototyping und Benchmarking des Modells verwendet werden konnte.
 Eine benutzerdefinierte Dataset-Klasse muss drei Funktionen implementieren: ___init__, __len__, und __getitem___. 
 
-## __init__:
+### __init__:
 Die Funktion **__init__** wird einmal bei der Instanziierung des Dataset-Objekts ausgeführt. Sie initialisiert das Verzeichnis mit den Bildern, die Anmerkungsdatei und die beiden Transformationen.
 
-## __len__:
+### __len__:
 Die Funktion **__len__** gibt die Anzahl der Stichproben in unserem Datensatz zurück.
 
-## __getitem__:
+### __getitem__:
 Die Funktion **__getitem__** lädt eine Probe aus dem Datensatz mit dem angegebenen Index idx und gibt sie zurück. Anhand des Index identifiziert sie den Speicherort des Bildes auf der Festplatte, konvertiert es mit read_image in einen Tensor, holt die entsprechende Bezeichnung aus den csv-Daten in self.img_labels, ruft die Transformationsfunktionen für sie auf (falls zutreffend) und gibt das Tensor-Bild und die entsprechende Bezeichnung in einem Tupel zurück.
 Aber in unser Arbeit wurde sehr simpler implementiert wurde, da wir keine Image oder Mesh aus dem Zeitlichen und Ressourclichen gründe testen wollten.
 
