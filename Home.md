@@ -1,27 +1,27 @@
+# Wiki Hompage
+
+- - -
+
 Welcome to the bcg-neural-implicits wiki!
 
-26.01.2023 ==>
-Dies ist die erste Linie oder der Startpunkt.
-Online Sitzung.
+---
 
-01.02.2023 ==>
-1. Persönliche Treffen auf dem Campus, Aufgabenbesprechung, Aufgabenteilung, Klärung bisheriger Probleme und weitere Planung.
-2. Test cnn- und Model Code.
+## The Project
 
-09.02.2023 ==>
-https://towardsdatascience.com/build-a-simple-neural-network-using-pytorch-38c55158028d
+This project is based on the paper [Overfit Neural Networks as a Compact Shape Representation](https://aps.arxiv.org/pdf/2009.09808v1.pdf) ([updated version](https://openreview.net/pdf?id=_QnwcbR-GG)). 
 
-10.02.2023 ==> 
-15.02.2023 ==>
+This paper suggests a method to store geometry data in form of weights of a neural network instead of meshes or SDFs. This would produce an implicit shape representation the paper calls ``neural implicit``. To produce a neural implicit a neural network is overfit to one specific geometry and the weights of the resulting network along with its model structure are stored as one file.
 
-21.02.2023 ==>
-22.02.2023 ==>
-23.02.2023 ==>
+The goal for this project is to reproduce one such overfit neural network and evaluate its accuracy.
 
+## The Wiki
 
-***
-Ressource:
-* https://pytorch.org/docs/stable/index.html
-* https://www.dgp.toronto.edu/projects/fast-winding-numbers/
-* http://www.gradientspace.com/tutorials/2018/9/14/point-set-fast-winding
-* https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9005550/ => (Implicit modeling Medizin)
+Pages within this wiki:
+
+1. [Home](https://github.com/tschmele/bcg-neural-implicits/wiki) (<-- you are here)
+2. [The Process](https://github.com/tschmele/bcg-neural-implicits/wiki/The-Process) (<-- main tl;dr)
+1. [Dataset Generation](https://github.com/tschmele/bcg-neural-implicits/wiki/Dataset-Generation-README) (<-- detail pages)
+2. [Neural Networks](https://github.com/tschmele/bcg-neural-implicits/wiki/NN) (<-- detail pages)
+3. [Error Evaluation](https://github.com/tschmele/bcg-neural-implicits/wiki/Error-Evaluation-README) (<-- detail pages)
+1. [Results](https://github.com/tschmele/bcg-neural-implicits/wiki/Results) (<-- our results)
+30. [Dropped Ideas](https://github.com/tschmele/bcg-neural-implicits/wiki/Dropped-Ideas) (<-- honorable mentions)
