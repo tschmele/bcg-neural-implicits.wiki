@@ -2,7 +2,7 @@
 
 - - -
 
-.
+Here are the results after analysing four differently trained neural networks and their absolute errors over 100 epochs each.
 
 ---
 
