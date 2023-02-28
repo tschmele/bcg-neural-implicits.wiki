@@ -31,13 +31,13 @@ Die Funktion **__init__** wird einmal bei der Instanziierung des Dataset-Objekts
 Die Funktion **__len__** gibt die Anzahl der Stichproben in unserem Datensatz zurück.
 
 ### __getitem__:
-Die Funktion **__getitem__** lädt eine Probe aus dem Datensatz mit dem angegebenen Index idx und gibt sie zurück. Anhand des Index identifiziert sie den Speicherort des Bildes auf der Festplatte, konvertiert es mit read_image in einen Tensor, holt die entsprechende Bezeichnung aus den csv-Daten in self.img_labels, ruft die Transformationsfunktionen für sie auf (falls zutreffend) und gibt das Tensor-Bild und die entsprechende Bezeichnung in einem Tupel zurück.
+Die Funktion **__getitem__** lädt eine Probe aus dem Datensatz mit dem angegebenen Index **idx ** und gibt sie zurück. Anhand des Index identifiziert sie den Speicherort des Bildes auf der Festplatte, konvertiert es mit read_image in einen Tensor, holt die entsprechende Bezeichnung aus den csv-Daten in _self.img_labels_, ruft die Transformationsfunktionen für sie auf (falls zutreffend) und gibt das Tensor-Bild und die entsprechende Bezeichnung in einem Tupel zurück.
 Aber in unser Arbeit wurde sehr simpler implementiert wurde, da wir keine Image oder Mesh aus dem Zeitlichen und Ressourclichen gründe testen wollten.
 
 
 # Models:
 Es wurde erst ein einfaches Modell durch Unterklassifizierung von th.nn.Module definiert und dann konstruktoriert. 
-In Unserem Fall wie vorher abgeklärt wurde keine flatten_Funktion (_self.flatten = th.nn.Flatten()_), weil unsere Daten keine Bild oder Mesh beinhaltet, sondern nur Punkten.
+In Unserem Fall wie vorher abgeklärt wurde keine _flatten_Funktion_ ( _self.flatten = th.nn.Flatten()_ ), weil unsere Daten keine Bild oder Mesh beinhaltet, sondern nur Punkten.
 Deswegen laut Paper acht **Hidden Layer** und ein Output. Input wäre 3 (X, Y, Z) Daten mal 32 Knoten bis achte Layer (jede Layer _Linear_ und _ReLU_) und die Output Layer (die neunte) Linear mit _Tanh _Funktion und ein Output.
 Durch die Forward Funktion definiert die Berechnung in Vorwärtsrichtung. Sie wird von pytorch aufgerufen und wenn das Modell ausgewertet wird. Die Eingabe wird einfach durch die im Konstruktor definierten Layers geleitet.
 Es wird durch alle Layers durlaufen gelassen und danach am Ende wird die Output return.
